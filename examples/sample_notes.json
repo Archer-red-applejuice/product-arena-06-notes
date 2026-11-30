@@ -1,0 +1,34 @@
+{
+  "note": "示意示例，非正式案例结果。展示 notes.json 完整结构。",
+  "case_id": "example-not-a-real-case",
+  "sections": [
+    {"heading": "Abstract", "level": 1, "source_id": "10.1000/example", "paragraph_id": "s1", "order": 1},
+    {"heading": "1 Introduction", "level": 1, "source_id": "10.1000/example", "paragraph_id": "s2", "order": 2},
+    {"heading": "2 Method", "level": 1, "source_id": "10.1000/example", "paragraph_id": "s3", "order": 3}
+  ],
+  "paper_card": {
+    "research_question": "Can graph neural networks improve node classification accuracy?",
+    "objective": "Study the accuracy gain of GNNs over MLP on citation networks.",
+    "methods": "Graph convolutional network with 2 layers",
+    "data": "Cora citation network (2708 nodes)",
+    "key_findings": [
+      {"statement": "GNNs outperform MLP by 3.1% on Cora.",
+       "anchor": {"source_id": "10.1000/example", "paragraph_id": "p4", "quote": "GNNs outperform MLP on the Cora dataset by 3.1%"}}
+    ],
+    "limitations": "Higher memory usage; single dataset.",
+    "contributions": "Empirical accuracy gain on citation networks.",
+    "conditions": "Results hold on the Cora dataset with the given hyperparameters."
+  },
+  "knowledge_points": [
+    {"kp_id": "kp1", "concept": "graph neural network", "type": "result",
+     "statement": "GNNs outperform MLP on Cora by 3.1%.",
+     "anchor": {"source_id": "10.1000/example", "paragraph_id": "p4", "quote": "GNNs outperform MLP on the Cora dataset by 3.1%"},
+     "uncertainty": "low", "related": []},
+    {"kp_id": "kp2", "concept": "limitation", "type": "limitation",
+     "statement": "The method requires more memory than MLP.",
+     "anchor": {"source_id": "10.1000/example", "paragraph_id": "p9", "quote": "Our method improves accuracy but requires more memory"},
+     "uncertainty": "low", "related": ["kp1"]}
+  ],
+  "uncertainty": [],
+  "change_records": []
+}
